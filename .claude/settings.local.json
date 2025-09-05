@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(docker:*)",
+      "Bash(gh auth:*)",
+      "WebSearch",
+      "Bash(python:*)",
+      "WebFetch(domain:www.nespresso.com)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run production:localhost:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run start:*)",
+      "Bash(dir:*)",
+      "Bash(vercel:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "WebFetch(domain:nespresso.wolthers.com)",
+      "WebFetch(domain:localhost)",
+      "Bash(curl:*)",
+      "WebFetch(domain:project-test-4n7okkla1-luiz-gustavos-projects-9584dbaa.vercel.app)",
+      "Bash(npm audit:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

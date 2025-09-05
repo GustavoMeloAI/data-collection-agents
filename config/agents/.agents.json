@@ -1,0 +1,82 @@
+{
+  "scanner": {
+    "name": "Scanner Agent",
+    "description": "Proactive code analysis and reconnaissance"
+  },
+  "refactor": {
+    "name": "Refactor Agent", 
+    "description": "Automatic code organization and cleanup"
+  },
+  "auditor": {
+    "name": "Auditor Agent",
+    "description": "Continuous quality verification"
+  },
+  "planner": {
+    "name": "Project Planner Agent",
+    "description": "Strategic planning and optimization"
+  },
+  "worker": {
+    "name": "Worker Agent",
+    "description": "Automated maintenance and routine tasks"
+  },
+  "architect": {
+    "name": "Architect Agent", 
+    "description": "Proactive design reviews and architecture optimization"
+  },
+  "prd_writer": {
+    "name": "PRD Writer Agent",
+    "description": "Automated documentation updates"
+  },
+  "agent_organizer": {
+    "name": "Agent Organizer",
+    "description": "Multi-agent task coordination"
+  },
+  "documentation_expert": {
+    "name": "Documentation Expert",
+    "description": "Technical documentation expert"
+  },
+  "security_auditor": {
+    "name": "Security Auditor", 
+    "description": "Comprehensive security assessments"
+  },
+  "product_manager": {
+    "name": "Product Manager",
+    "description": "Strategic product management"
+  },
+  "ai_engineer": {
+    "name": "AI Engineer",
+    "description": "LLM-powered applications and RAG systems"
+  },
+  "data_engineer": {
+    "name": "Data Engineer",
+    "description": "Scalable data infrastructure design"
+  },
+  "data_scientist": {
+    "name": "Data Scientist", 
+    "description": "Advanced SQL and BigQuery optimization"
+  },
+  "database_optimizer": {
+    "name": "Database Optimizer",
+    "description": "Database performance optimization"
+  },
+  "graphql_architect": {
+    "name": "GraphQL Architect",
+    "description": "High-performance GraphQL APIs"
+  },
+  "ml_engineer": {
+    "name": "ML Engineer",
+    "description": "Production ML systems and MLOps"
+  },
+  "postgresql_pglite_pro": {
+    "name": "PostgreSQL PgLite Pro",
+    "description": "PostgreSQL and in-browser database solutions"
+  },
+  "prompt_engineer": {
+    "name": "Prompt Engineer",
+    "description": "Advanced LLM interaction design"
+  },
+  "backend_architect": {
+    "name": "Backend Architect", 
+    "description": "Scalable backend system design"
+  }
+}

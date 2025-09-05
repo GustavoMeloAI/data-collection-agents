@@ -1,0 +1,106 @@
+{
+  "sharepoint": {
+    "site_url": "https://wolthers.sharepoint.com/sites/nespresso-triple-aaa",
+    "db_folder_path": "/Shared Documents/DB",
+    "consolidado_file": "Consolidado_Wolthers.xlsx",
+    "file_patterns": [
+      "MI_*.xlsx",
+      "*_DB.xlsx"
+    ],
+    "supported_sheets": ["DB", "Data", "Sheet1"],
+    "authentication": {
+      "method": "service_principal",
+      "tenant_id": "${SHAREPOINT_TENANT_ID}",
+      "client_id": "${SHAREPOINT_CLIENT_ID}",
+      "client_secret": "${SHAREPOINT_CLIENT_SECRET}"
+    }
+  },
+  "database": {
+    "host": "${POSTGRES_HOST}",
+    "port": "${POSTGRES_PORT}",
+    "database": "${POSTGRES_DB}",
+    "user": "${POSTGRES_USER}",
+    "password": "${POSTGRES_PASSWORD}",
+    "sslmode": "${POSTGRES_SSLMODE}"
+  },
+  "sync_settings": {
+    "batch_size": 1000,
+    "max_retries": 3,
+    "retry_delay_seconds": 30,
+    "parallel_processing": false,
+    "backup_before_sync": true,
+    "validate_data_quality": true
+  },
+  "data_mapping": {
+    "required_columns": [
+      "ID AAA:",
+      "Nome Fazenda:",
+      "Cluster:",
+      "Safra ou Talhão"
+    ],
+    "column_mappings": {
+      "Source.Name": "source_file",
+      "Cluster:": "cluster", 
+      "Subcluster (se aplicado):": "subcluster",
+      "Nome Fazenda:": "nome_fazenda",
+      "ID AAA:": "id_aaa",
+      "Área total da fazenda (ha):": "area_total_fazenda",
+      "Área plantada de café (ha):": "area_plantada_cafe",
+      "Área Irrigada (ha)": "area_irrigada",
+      "Safra ou Talhão": "safra_talhao",
+      "Piloto Regenerativo": "piloto_regenerativo",
+      "Nome do Talhão": "nome_talhao",
+      "Ano de plantio": "ano_plantio",
+      "Ano da ultima poda": "ano_ultima_poda",
+      "Variedade": "variedade",
+      "Area do talhão": "area_talhao",
+      "A fazenda tem um plano de renovação (Sim/Não)": "plano_renovacao",
+      "Media de produtividade dos ultimos 24 meses (scs/ha)": "media_produtividade_24m",
+      "Rendimento do café da lavoura para cafe beneficiado na safra avaliada (Lts/sc)": "rendimento_cafe_beneficiado",
+      "Custo por hectare R$": "custo_por_hectare",
+      "Qual a densidade de plantio da fazendas (# plantas/ha)": "densidade_plantio",
+      "Porcentagem da area de café da fazenda menos de 8 anos de idade (%)": "plantas_menores_8anos",
+      "Quantos hectares foram plantados ou replantados nos ultimos 12 meses ": "hectares_plantados_12m",
+      "Quantos hectares foram podados (qualquer poda) nos ultimos 12 meses ": "hectares_podados_12m",
+      "Quantos hectares foram adensados nos ultimos 12 meses ": "hectares_adensamento_12m",
+      "Porcentagem das plantas resistentes a doenças (%)": "plantas_resistentes_doencas"
+    },
+    "data_types": {
+      "piloto_regenerativo": "boolean",
+      "area_total_fazenda": "decimal",
+      "area_plantada_cafe": "decimal", 
+      "area_irrigada": "decimal",
+      "safra_talhao": "integer",
+      "ano_plantio": "integer",
+      "ano_ultima_poda": "integer",
+      "area_talhao": "decimal",
+      "media_produtividade_24m": "decimal",
+      "rendimento_cafe_beneficiado": "decimal",
+      "custo_por_hectare": "decimal",
+      "densidade_plantio": "decimal",
+      "plantas_menores_8anos": "decimal",
+      "hectares_plantados_12m": "decimal",
+      "hectares_podados_12m": "decimal",
+      "hectares_adensamento_12m": "decimal",
+      "plantas_resistentes_doencas": "decimal"
+    }
+  },
+  "notifications": {
+    "email": {
+      "enabled": false,
+      "smtp_server": "",
+      "recipients": []
+    },
+    "teams": {
+      "enabled": false,
+      "webhook_url": ""
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file_path": "logs/sharepoint_sync.log",
+    "max_file_size_mb": 10,
+    "backup_count": 5,
+    "console_output": true
+  }
+}

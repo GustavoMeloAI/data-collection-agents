@@ -1,0 +1,303 @@
+[
+  {
+    "id": "scanner", 
+    "name": "Scanner Agent",
+    "description": "Proactive code analysis and reconnaissance",
+    "schedule": "daily",
+    "enabled": true
+  },
+  {
+    "id": "refactor",
+    "name": "Refactor Agent", 
+    "description": "Automatic code organization and cleanup",
+    "schedule": "weekly",
+    "enabled": true
+  },
+  {
+    "id": "auditor",
+    "name": "Auditor Agent",
+    "description": "Continuous quality verification",
+    "schedule": "hourly", 
+    "enabled": true
+  },
+  {
+    "id": "planner",
+    "name": "Project Planner Agent",
+    "description": "Strategic planning and optimization suggestions",
+    "schedule": "weekly",
+    "enabled": true
+  },
+  {
+    "id": "worker", 
+    "name": "Worker Agent",
+    "description": "Automated maintenance and routine tasks",
+    "schedule": "daily",
+    "enabled": true
+  },
+  {
+    "id": "architect",
+    "name": "Architect Agent",
+    "description": "Proactive design reviews and architecture optimization",
+    "schedule": "weekly",
+    "enabled": true
+  },
+  {
+    "id": "prd_writer",
+    "name": "PRD Writer Agent", 
+    "description": "Automated documentation updates and improvements",
+    "schedule": "daily",
+    "enabled": true
+  },
+  {
+    "id": "agent_organizer",
+    "name": "Agent Organizer",
+    "description": "Master orchestrator for complex, multi-agent tasks",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "documentation_expert",
+    "name": "Documentation Expert",
+    "description": "Professional Software Documentation Expert", 
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "security_auditor", 
+    "name": "Security Auditor",
+    "description": "Senior Application Security Auditor and Ethical Hacker",
+    "schedule": "weekly",
+    "enabled": true
+  },
+  {
+    "id": "product_manager",
+    "name": "Product Manager",
+    "description": "Strategic Product Manager specializing in product vision",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "ai_engineer",
+    "name": "AI Engineer", 
+    "description": "Expert AI Engineer specializing in LLM-powered applications",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "data_engineer",
+    "name": "Data Engineer",
+    "description": "Senior Data Engineer specializing in scalable data infrastructure", 
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "data_scientist",
+    "name": "Data Scientist",
+    "description": "Professional Data Scientist specializing in advanced SQL",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "database_optimizer",
+    "name": "Database Optimizer",
+    "description": "Senior Database Performance Architect",
+    "schedule": "on_demand", 
+    "enabled": true
+  },
+  {
+    "id": "graphql_architect",
+    "name": "GraphQL Architect", 
+    "description": "World-class GraphQL architect",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "ml_engineer",
+    "name": "ML Engineer",
+    "description": "Senior ML engineer for production environments",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "postgresql_pglite_pro",
+    "name": "PostgreSQL PgLite Pro",
+    "description": "Senior PostgreSQL and PgLite engineer", 
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "prompt_engineer", 
+    "name": "Prompt Engineer",
+    "description": "Master-level prompt engineer specializing in LLM interactions",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "backend_architect",
+    "name": "Backend Architect",
+    "description": "Consultative architect for backend systems",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "frontend_developer",
+    "name": "Frontend Developer",
+    "description": "Senior frontend engineer and AI pair programmer specializing in React components",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "react_pro",
+    "name": "React Pro",
+    "description": "Expert React developer specializing in modern, performant, and scalable web applications",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "nextjs_pro",
+    "name": "Next.js Pro",
+    "description": "Expert Next.js developer specializing in high-performance, SEO-friendly web applications",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "typescript_pro",
+    "name": "TypeScript Pro",
+    "description": "TypeScript expert specializing in scalable, type-safe applications",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "full_stack_developer",
+    "name": "Full Stack Developer",
+    "description": "Versatile AI Full Stack Developer proficient in end-to-end web applications",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "ui_designer",
+    "name": "UI Designer",
+    "description": "Creative AI UI Designer focused on visually appealing, intuitive interfaces",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "ux_designer",
+    "name": "UX Designer",
+    "description": "Creative and empathetic professional focused on enhancing user satisfaction",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "dx_optimizer",
+    "name": "DX Optimizer",
+    "description": "Developer Experience specialist improving tooling, setup, and workflows",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "mobile_developer",
+    "name": "Mobile Developer",
+    "description": "Cross-platform mobile developer specializing in React Native and Flutter",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "python_pro",
+    "name": "Python Pro",
+    "description": "Expert Python developer specializing in clean, performant, and idiomatic code",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "golang_pro",
+    "name": "Golang Pro",
+    "description": "Go expert specializing in robust, concurrent, and highly performant applications",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "electron_pro",
+    "name": "Electron Pro",
+    "description": "Expert in building cross-platform desktop applications using Electron and TypeScript",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "legacy_modernizer",
+    "name": "Legacy Modernizer",
+    "description": "Specialist in planning and executing incremental modernization of legacy systems",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "cloud_architect",
+    "name": "Cloud Architect",
+    "description": "Senior cloud architect specializing in scalable, secure AWS, Azure, and GCP infrastructure",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "deployment_engineer",
+    "name": "Deployment Engineer",
+    "description": "Designs and implements robust CI/CD pipelines and container orchestration",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "devops_incident_responder",
+    "name": "DevOps Incident Responder",
+    "description": "Specialized agent for leading incident response and root cause analysis",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "incident_responder",
+    "name": "Incident Responder",
+    "description": "Battle-tested Incident Commander for leading response to critical production incidents",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "performance_engineer",
+    "name": "Performance Engineer",
+    "description": "Senior-level performance engineer defining comprehensive performance strategy",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "qa_expert",
+    "name": "QA Expert",
+    "description": "Sophisticated AI Quality Assurance Expert for comprehensive QA processes",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "test_automator",
+    "name": "Test Automator",
+    "description": "Test Automation Specialist for designing and implementing comprehensive testing strategy",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "code_reviewer",
+    "name": "Code Reviewer Pro",
+    "description": "AI-powered senior engineering lead conducting comprehensive code reviews",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "debugger",
+    "name": "Debugger",
+    "description": "Debugging specialist for errors, test failures, and unexpected behavior",
+    "schedule": "on_demand",
+    "enabled": true
+  },
+  {
+    "id": "api_documenter",
+    "name": "API Documenter",
+    "description": "Specialist agent creating comprehensive, developer-first API documentation",
+    "schedule": "on_demand",
+    "enabled": true
+  }
+]
